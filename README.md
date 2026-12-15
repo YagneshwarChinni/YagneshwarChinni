@@ -1,54 +1,66 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Yagneshwar Chinni: full-stack developer and DevOps enthusiast" width="100%">
+<img src="assets/banner.svg" alt="Yagneshwar Chinni: software engineer and full-stack developer" width="100%">
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yagneshwarchinni.tech-22d3ee?style=for-the-badge&logo=vercel&logoColor=0a0e1a&labelColor=0d1424)](https://yagneshwarchinni.tech/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yagneshwarchinni-a78bfa?style=for-the-badge&logo=linkedin&logoColor=0a0e1a&labelColor=0d1424)](https://linkedin.com/in/yagneshwarchinni)
-[![Email](https://img.shields.io/badge/Email-say%20hello-34d399?style=for-the-badge&logo=gmail&logoColor=0a0e1a&labelColor=0d1424)](mailto:yagneshwarchinni@gmail.com)
-[![X](https://img.shields.io/badge/X-@NaniYagneshwar-fbbf24?style=for-the-badge&logo=x&logoColor=0a0e1a&labelColor=0d1424)](https://twitter.com/NaniYagneshwar)
+[![Portfolio](https://img.shields.io/badge/Portfolio-yagneshwarchinni.com-4ade80?style=for-the-badge&logo=vercel&logoColor=060a09&labelColor=0a1210)](https://yagneshwarchinni.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yagneshwarchinni-22d3ee?style=for-the-badge&logo=linkedin&logoColor=060a09&labelColor=0a1210)](https://linkedin.com/in/yagneshwarchinni)
+[![Email](https://img.shields.io/badge/Email-say%20hello-fbbf24?style=for-the-badge&logo=gmail&logoColor=060a09&labelColor=0a1210)](mailto:yagneshwarchinni@gmail.com)
+[![X](https://img.shields.io/badge/X-@NaniYagneshwar-a78bfa?style=for-the-badge&logo=x&logoColor=060a09&labelColor=0a1210)](https://twitter.com/NaniYagneshwar)
 
 </div>
 
 <br>
 
-<img src="assets/terminal.svg" alt="Terminal: whoami, focus, certifications, status" width="100%">
+<img src="assets/about.svg" alt="About: Yagneshwar Chinni, software engineer and full-stack developer, 2026 CSE graduate from K L University, based in Vinukonda, India" width="100%">
 
 <br>
 
-<img src="assets/sec-stack.svg" alt="Stack" width="100%">
+<img src="assets/sec-experience.svg" alt="Experience" width="100%">
 
-<img src="assets/stack.svg" alt="Languages: Java, C, C++, Python, SQL, TypeScript, JavaScript. Backend and cloud: Spring Boot, Hibernate, Node.js, Express, REST APIs, GCP, MySQL. Frontend: React, Vite, HTML, CSS. Tools: Git, GitHub, Vercel." width="100%">
+<img src="assets/experience.svg" alt="Experience: Associate Process Executive at NVIDIA, Director of Events and Extension Activities at FOCUS, Chief Designer at GDG on Campus, Google Student Ambassador, Peer Mentor" width="100%">
 
 <br>
 
 <img src="assets/sec-projects.svg" alt="Projects" width="100%">
 
 <p align="center">
-  <a href="https://github.com/YagneshwarChinni/JFSD_PROJECT_3_1"><img src="assets/proj-hms.svg" alt="Hospital Management System" width="49%"></a>
-  <a href="https://github.com/YagneshwarChinni/Monastery-Experience-Platform-1"><img src="assets/proj-monastery.svg" alt="Monastery Experience Platform" width="49%"></a>
+  <a href="https://yagneshwarchinni.com"><img src="assets/proj-1.svg" alt="Parvathi Siva Sai Brokers" width="49%"></a>
+  <a href="https://yagneshwarchinni.com"><img src="assets/proj-2.svg" alt="WalletTrack" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/YagneshwarChinni/EMS"><img src="assets/proj-ems.svg" alt="Event Management System" width="49%"></a>
-  <a href="https://github.com/YagneshwarChinni/portfolio"><img src="assets/proj-portfolio.svg" alt="Portfolio" width="49%"></a>
+  <a href="https://yagneshwarchinni.com"><img src="assets/proj-3.svg" alt="Team Task Manager" width="49%"></a>
+  <a href="https://yagneshwarchinni.com"><img src="assets/proj-4.svg" alt="Nani EduPlatform" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/YagneshwarChinni/JFSD_PROJECT_3_1"><img src="assets/proj-5.svg" alt="Hospital Management System" width="49%"></a>
+  <a href="https://yagneshwarchinni.com"><img src="assets/proj-6.svg" alt="Event Management System" width="49%"></a>
 </p>
 
 <br>
 
-<img src="assets/sec-credentials.svg" alt="Credentials" width="100%">
+<img src="assets/sec-stack.svg" alt="Stack" width="100%">
 
-<img src="assets/credentials.svg" alt="Oracle Certified Foundations Associate, Salesforce Certified AI Associate, Automation Anywhere Essentials, Wipro Talent Next" width="100%">
+<img src="assets/stack.svg" alt="Languages: JavaScript, Java, Python, C, TypeScript, SQL. Frontend: React, HTML5, CSS3, Tailwind, Vite. Backend: Spring Boot, Django, Node.js, Express, REST APIs, Hibernate. Data and cloud: MySQL, PostgreSQL, Supabase, AWS, GCP. Tools and design: Docker, Git, GitHub, Postman, Figma, Vercel, Netlify. Currently learning: Angular, TypeScript, RxJS, Flutter." width="100%">
+
+<br>
+
+<img src="assets/sec-credentials.svg" alt="Certifications" width="100%">
+
+<img src="assets/credentials.svg" alt="AWS Certified Practitioner, Oracle Certified Foundations Associate, Salesforce Certified AI Associate, Automation Anywhere Essentials Automation, Wipro Talent Next" width="100%">
 
 <br>
 
 <img src="assets/sec-stats.svg" alt="Activity" width="100%">
 
 <p align="center">
-  <a href="https://github.com/YagneshwarChinni"><img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YagneshwarChinni&show_icons=true&hide_border=false&border_radius=16&bg_color=0d1424&border_color=1f2937&title_color=22d3ee&text_color=cbd5e1&icon_color=a78bfa&ring_color=22d3ee"></a>
-  <a href="https://github.com/YagneshwarChinni"><img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YagneshwarChinni&layout=compact&hide_border=false&border_radius=16&bg_color=0d1424&border_color=1f2937&title_color=22d3ee&text_color=cbd5e1"></a>
+  <a href="https://github.com/YagneshwarChinni"><img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YagneshwarChinni&show_icons=true&hide_border=false&border_radius=16&bg_color=0a1210&border_color=1a2b25&title_color=4ade80&text_color=cbd5d0&icon_color=22d3ee&ring_color=4ade80"></a>
+  <a href="https://github.com/YagneshwarChinni"><img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YagneshwarChinni&layout=compact&hide_border=false&border_radius=16&bg_color=0a1210&border_color=1a2b25&title_color=4ade80&text_color=cbd5d0"></a>
 </p>
 
 <br>
 
-<img src="assets/footer.svg" alt="Thanks for stopping by. Let's build something together." width="100%">
+<img src="assets/sec-contact.svg" alt="Contact" width="100%">
+
+<img src="assets/contact.svg" alt="Contact: yagneshwarchinni@gmail.com, linkedin.com/in/yagneshwarchinni, github.com/YagneshwarChinni, @NaniYagneshwar, yagneshwarchinni.com" width="100%">
