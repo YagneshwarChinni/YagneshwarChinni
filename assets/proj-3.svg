@@ -1,16 +1,16 @@
 <svg width="590" height="240" viewBox="0 0 590 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Team Task Manager project card">
 <defs><clipPath id="clip"><rect width="590" height="240" rx="16"/></clipPath>
-<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22c55e" stop-opacity="0"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
 <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter></defs>
 <style>text{white-space:pre}.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'Courier New',monospace}.sans{font-family:Inter,'Segoe UI',system-ui,-apple-system,sans-serif}.sweep{animation:sweep 4s ease-in-out infinite}@keyframes sweep{0%{transform:translateX(0)}100%{transform:translateX(740px)}}</style>
 <rect width="590" height="240" rx="16" fill="#0a1210"/>
-<g clip-path="url(#clip)"><circle cx="540" cy="30" r="70" fill="#a78bfa" opacity="0.16" filter="url(#blur)"/><rect class="sweep" style="animation-delay:1.4s" x="-150" y="0" width="150" height="3" fill="url(#sw)"/></g>
+<g clip-path="url(#clip)"><circle cx="540" cy="30" r="70" fill="#22c55e" opacity="0.16" filter="url(#blur)"/><rect class="sweep" style="animation-delay:1.4s" x="-150" y="0" width="150" height="3" fill="url(#sw)"/></g>
 <rect x="0.5" y="0.5" width="589" height="239" rx="16" stroke="#1a2b25"/>
-<text class="mono" x="566" y="92" font-size="64" font-weight="800" fill="#a78bfa" fill-opacity="0.14" text-anchor="end">03</text>
-<text class="mono" x="24" y="44" font-size="12" letter-spacing="2" fill="#a78bfa">FULL-STACK · RBAC</text>
-<text class="sans" x="24" y="88" font-size="26" font-weight="700" fill="#e6f0eb">Team Task Manager</text>
-<text class="sans" x="24" y="122" font-size="15" fill="#7d968c">Project and task platform with role-based access,</text>
-<text class="sans" x="24" y="145" font-size="15" fill="#7d968c">Supabase Auth and edge functions.</text>
-<g class="mono"><rect x="24.0" y="168" width="58.5" height="26" rx="13.0" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.35"/><text x="53.2" y="185.2" font-size="12" fill="#e6f0eb" text-anchor="middle">React</text><rect x="90.5" y="168" width="95.0" height="26" rx="13.0" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.35"/><text x="138.0" y="185.2" font-size="12" fill="#e6f0eb" text-anchor="middle">TypeScript</text><rect x="193.5" y="168" width="80.4" height="26" rx="13.0" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.35"/><text x="233.7" y="185.2" font-size="12" fill="#e6f0eb" text-anchor="middle">Supabase</text><rect x="281.9" y="168" width="95.0" height="26" rx="13.0" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.35"/><text x="329.4" y="185.2" font-size="12" fill="#e6f0eb" text-anchor="middle">PostgreSQL</text></g>
-<text class="mono" x="24" y="222" font-size="13" fill="#a78bfa">view on portfolio →</text>
+<text class="mono" x="566" y="92" font-size="64" font-weight="800" fill="#22c55e" fill-opacity="0.14" text-anchor="end">03</text>
+<text class="mono" x="24" y="44" font-size="12" letter-spacing="2" fill="#22c55e">FULL-STACK · RBAC</text>
+<text class="sans" x="24" y="88" font-size="26" font-weight="700" fill="#d1fae5">Team Task Manager</text>
+<text class="sans" x="24" y="122" font-size="15" fill="#6b9a84">Project and task platform with role-based access,</text>
+<text class="sans" x="24" y="145" font-size="15" fill="#6b9a84">Supabase Auth and edge functions.</text>
+<g class="mono"><rect x="24.0" y="168" width="58.5" height="26" rx="13.0" fill="#22c55e" fill-opacity="0.08" stroke="#22c55e" stroke-opacity="0.35"/><text x="53.2" y="185.2" font-size="12" fill="#d1fae5" text-anchor="middle">React</text><rect x="90.5" y="168" width="95.0" height="26" rx="13.0" fill="#22c55e" fill-opacity="0.08" stroke="#22c55e" stroke-opacity="0.35"/><text x="138.0" y="185.2" font-size="12" fill="#d1fae5" text-anchor="middle">TypeScript</text><rect x="193.5" y="168" width="80.4" height="26" rx="13.0" fill="#22c55e" fill-opacity="0.08" stroke="#22c55e" stroke-opacity="0.35"/><text x="233.7" y="185.2" font-size="12" fill="#d1fae5" text-anchor="middle">Supabase</text><rect x="281.9" y="168" width="95.0" height="26" rx="13.0" fill="#22c55e" fill-opacity="0.08" stroke="#22c55e" stroke-opacity="0.35"/><text x="329.4" y="185.2" font-size="12" fill="#d1fae5" text-anchor="middle">PostgreSQL</text></g>
+<text class="mono" x="24" y="222" font-size="13" fill="#22c55e">view on portfolio →</text>
 </svg>

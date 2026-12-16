@@ -5,9 +5,9 @@
 <br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yagneshwarchinni.com-4ade80?style=for-the-badge&logo=vercel&logoColor=060a09&labelColor=0a1210)](https://yagneshwarchinni.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yagneshwarchinni-22d3ee?style=for-the-badge&logo=linkedin&logoColor=060a09&labelColor=0a1210)](https://linkedin.com/in/yagneshwarchinni)
-[![Email](https://img.shields.io/badge/Email-say%20hello-fbbf24?style=for-the-badge&logo=gmail&logoColor=060a09&labelColor=0a1210)](mailto:yagneshwarchinni@gmail.com)
-[![X](https://img.shields.io/badge/X-@NaniYagneshwar-a78bfa?style=for-the-badge&logo=x&logoColor=060a09&labelColor=0a1210)](https://twitter.com/NaniYagneshwar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yagneshwarchinni-4ade80?style=for-the-badge&logo=linkedin&logoColor=060a09&labelColor=0a1210)](https://linkedin.com/in/yagneshwarchinni)
+[![Email](https://img.shields.io/badge/Email-say%20hello-4ade80?style=for-the-badge&logo=gmail&logoColor=060a09&labelColor=0a1210)](mailto:yagneshwarchinni@gmail.com)
+[![X](https://img.shields.io/badge/X-@NaniYagneshwar-4ade80?style=for-the-badge&logo=x&logoColor=060a09&labelColor=0a1210)](https://twitter.com/NaniYagneshwar)
 
 </div>
 
@@ -55,10 +55,10 @@
 <img src="assets/sec-streak.svg" alt="Daily streak" width="100%">
 
 <p align="center">
-  <a href="https://github.com/YagneshwarChinni"><img alt="GitHub daily streak" width="66%" src="https://streak-stats.demolab.com/?user=YagneshwarChinni&background=0a1210&border=1a2b25&ring=4ade80&fire=4ade80&currStreakNum=e6f0eb&currStreakLabel=4ade80&sideNums=e6f0eb&sideLabels=7d968c&dates=7d968c&stroke=1a2b25&border_radius=16"></a>
+  <a href="https://github.com/YagneshwarChinni"><img alt="GitHub daily streak" width="66%" src="https://streak-stats.demolab.com/?user=YagneshwarChinni&background=0a1210&border=1a2b25&ring=4ade80&fire=4ade80&currStreakNum=d1fae5&currStreakLabel=4ade80&sideNums=d1fae5&sideLabels=6b9a84&dates=6b9a84&stroke=1a2b25&border_radius=16"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/YagneshwarChinni"><img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YagneshwarChinni&show_icons=true&hide_border=false&border_radius=16&bg_color=0a1210&border_color=1a2b25&title_color=4ade80&text_color=cbd5d0&icon_color=22d3ee&ring_color=4ade80"></a>
+  <a href="https://github.com/YagneshwarChinni"><img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YagneshwarChinni&show_icons=true&hide_border=false&border_radius=16&bg_color=0a1210&border_color=1a2b25&title_color=4ade80&text_color=cbd5d0&icon_color=4ade80&ring_color=4ade80"></a>
   <a href="https://github.com/YagneshwarChinni"><img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YagneshwarChinni&layout=compact&hide_border=false&border_radius=16&bg_color=0a1210&border_color=1a2b25&title_color=4ade80&text_color=cbd5d0"></a>
 </p>
 
