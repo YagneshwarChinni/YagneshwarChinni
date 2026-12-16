@@ -1,0 +1,32 @@
+<svg width="1200" height="450" viewBox="0 0 1200 450" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yagneshwar Chinni: software engineer and full-stack developer">
+<defs></defs>
+<style>text{white-space:pre}.serif{font-family:Georgia,'Times New Roman',serif}.sans{font-family:Inter,'Segoe UI',system-ui,-apple-system,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'Courier New',monospace}.r{animation:cyc 9s infinite}.r2,.r3{opacity:0}.r2{animation-delay:3s}.r3{animation-delay:6s}
+@keyframes cyc{0%{opacity:0;transform:translateY(8px)}6%{opacity:1;transform:translateY(0)}30%{opacity:1;transform:translateY(0)}36%{opacity:0;transform:translateY(-8px)}100%{opacity:0}}
+.orb{transform-box:view-box;transform-origin:985px 180px;animation:spin 18s linear infinite}
+.slow{transform-box:view-box;transform-origin:985px 180px;animation:spin 90s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}</style>
+<defs><clipPath id="c"><rect x="1" y="1" width="1198" height="448" rx="24"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="1199" height="449" rx="24" fill="#0a0a0a" stroke="#232323"/>
+<g clip-path="url(#c)">
+  <circle cx="985" cy="180" r="170" stroke="#232323"/>
+  <circle cx="985" cy="180" r="135" stroke="#232323"/>
+  <circle cx="985" cy="180" r="100" stroke="#333333"/>
+  <circle class="slow" cx="985" cy="180" r="160" stroke="#8a8a8a" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <g class="orb"><circle cx="985" cy="45" r="5" fill="#ffffff"/></g>
+  <circle cx="985" cy="180" r="62" fill="#111111" stroke="#ffffff" stroke-width="1.5"/>
+  <text class="serif" x="985" y="196" font-size="50" font-style="italic" fill="#ffffff" text-anchor="middle">YC</text>
+</g>
+
+<text class="mono" x="56" y="78" font-size="12.5" letter-spacing="4" fill="#e8e8e8">SOFTWARE ENGINEER  ·  FULL-STACK DEVELOPER</text>
+<text class="serif" x="52" y="168" font-size="82" fill="#f5f5f5">Yagneshwar</text>
+<text class="serif" x="52" y="248" font-size="82" font-style="italic" fill="#ffffff">Chinni</text>
+<rect x="56" y="272" width="120" height="1.5" fill="#8a8a8a"/>
+<text class="sans" x="56" y="310" font-size="20" fill="#e8e8e8">◆</text>
+<text class="sans r r1" x="84" y="309" font-size="21" fill="#f5f5f5">Software Engineer</text>
+<text class="sans r r2" x="84" y="309" font-size="21" fill="#f5f5f5">Full-Stack Developer</text>
+<text class="sans r r3" x="84" y="309" font-size="21" fill="#f5f5f5">Frontend Developer</text>
+<text class="serif" x="56" y="342" font-size="17" font-style="italic" fill="#8a8a8a">"I like problems that take some digging."</text>
+<line x1="56" y1="366" x2="1144" y2="366" stroke="#232323"/>
+<text class="serif" x="56" y="406" font-size="28" fill="#ffffff">8.97</text><text class="mono" x="56" y="426" font-size="10.5" letter-spacing="2.5" fill="#8a8a8a">CGPA / 10</text><line x1="250" y1="382" x2="250" y2="428" stroke="#232323"/><text class="serif" x="274" y="406" font-size="28" fill="#ffffff">6</text><text class="mono" x="274" y="426" font-size="10.5" letter-spacing="2.5" fill="#8a8a8a">PROJECTS</text><line x1="468" y1="382" x2="468" y2="428" stroke="#232323"/><text class="serif" x="492" y="406" font-size="28" fill="#ffffff">5</text><text class="mono" x="492" y="426" font-size="10.5" letter-spacing="2.5" fill="#8a8a8a">CERTIFICATIONS</text><line x1="686" y1="382" x2="686" y2="428" stroke="#232323"/><text class="serif" x="710" y="406" font-size="28" fill="#ffffff">2026</text><text class="mono" x="710" y="426" font-size="10.5" letter-spacing="2.5" fill="#8a8a8a">CSE GRADUATE</text><line x1="904" y1="382" x2="904" y2="428" stroke="#232323"/><text class="serif" x="928" y="406" font-size="28" fill="#ffffff">NVIDIA</text><text class="mono" x="928" y="426" font-size="10.5" letter-spacing="2.5" fill="#8a8a8a">CURRENT ROLE</text>
+</svg>
